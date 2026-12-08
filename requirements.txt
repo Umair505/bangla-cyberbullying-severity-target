@@ -1,0 +1,16 @@
+# Python 3.10 - 3.12 recommended. Install PyTorch first for your GPU from https://pytorch.org/get-started/locally/
+torch>=2.1
+transformers>=4.40
+accelerate
+sentencepiece
+protobuf
+scikit-learn>=1.3
+pandas>=2.0
+numpy>=1.24
+scipy
+matplotlib
+openpyxl
+shap>=0.44
+lime
+jupyter
+git+https://github.com/csebuetnlp/normalizer
